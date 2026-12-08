@@ -1,0 +1,5 @@
+level,model,pinball,coverage_80,mean_width_80
+individual,boosting,0.057443,0.786332,0.482109
+individual,empirical,0.059812,0.731300,0.468586
+aggregate,boosting,2.530985,0.681011,19.088688
+aggregate,empirical,3.856648,0.692623,31.700530

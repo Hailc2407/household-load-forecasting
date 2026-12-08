@@ -1,0 +1,19 @@
+level,model,MAE,RMSE,nMAE
+individual,persistence,0.187457,0.404400,0.620056
+individual,weekly,0.183397,0.392953,0.606627
+individual,average,0.167153,0.342284,0.552896
+individual,"ridge, raw",0.154854,0.298418,0.512215
+individual,"ridge, scaled",0.157629,0.302775,0.521393
+individual,"boosting, raw",0.149870,0.295815,0.495728
+individual,"boosting, scaled",0.149537,0.297551,0.494628
+individual,"boosting, scaled, slow",0.149388,0.295815,0.494134
+individual,"boosting, scaled, shallow",0.151513,0.297209,0.501163
+aggregate,persistence,9.147705,13.695197,0.100860
+aggregate,weekly,5.925778,7.908270,0.065336
+aggregate,average,6.298776,8.731911,0.069449
+aggregate,"ridge, raw",5.287167,7.073134,0.058295
+aggregate,"ridge, scaled",5.380899,7.204130,0.059328
+aggregate,"boosting, raw",5.472087,7.414253,0.060334
+aggregate,"boosting, scaled",5.545766,7.712208,0.061146
+aggregate,"boosting, scaled, slow",5.564960,7.747167,0.061358
+aggregate,"boosting, scaled, shallow",5.400104,7.353308,0.059540

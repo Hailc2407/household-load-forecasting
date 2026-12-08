@@ -1,0 +1,6 @@
+model,individual_nMAE,aggregate_direct_nMAE,aggregate_bottom_up_nMAE,aggregate_direct_nMAE_17_21
+persistence,0.600030,0.086984,0.086984,0.064868
+weekly,0.610693,0.086969,0.086969,0.093952
+average,0.544049,0.070257,0.070257,0.067869
+ridge,0.501592,0.070657,0.074085,0.076853
+boosting,0.479980,0.069447,0.061492,0.074771

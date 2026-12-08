@@ -1,0 +1,9 @@
+model,MAE,RMSE,nMAE
+"persistence, direct",10.820814,16.593422,0.098828
+"weekly, direct",9.490385,12.405233,0.086677
+"average, direct",8.305953,11.469007,0.075859
+"ridge, direct",7.479707,10.028168,0.068313
+"boosting, direct",7.514083,10.204852,0.068627
+"ridge, bottom-up",9.206891,12.454850,0.084088
+"boosting, bottom-up",7.864518,10.719104,0.071828
+"boosting median, bottom-up",28.896009,34.142036,0.263911
